@@ -199,12 +199,12 @@ function renderOrderPlainText(order) {
     `- Delivery Method: Courier`,
     ``,
     `ITEMS IN THIS ORDER:`,
-    `- 1x 15.6-inch Laptop N5095 16GB RAM 256GB SSD Intel Quad Windows 11 - R 999.00`,
+    `- 1x 15.6-inch Laptop N5095 16GB RAM 256GB SSD Intel Quad Windows 11 - R 597.00`,
     ``,
     `PAYMENT SUMMARY:`,
-    `- Subtotal: R 999.00`,
+    `- Subtotal: R 597.00`,
     `- Shipping: Free`,
-    `- Total Paid: R 999.00`,
+    `- Total Paid: R 597.00`,
     ``,
     `TRACK YOUR ORDER:`,
     `${trackUrl}`,
@@ -516,7 +516,7 @@ async function handler(req, res) {
                     || '15.6-inch Laptop N5095 16GB RAM 256GB SSD Intel Quad Windows 11';
   const productPrice = item.totalPrice != null
                     ? item.totalPrice
-                    : (item.price != null ? item.price : (payload.amount != null ? payload.amount : 999));
+                    : (item.price != null ? item.price : (payload.amount != null ? payload.amount : 597));
   const currency     = item.currency || payload.currency || 'ZAR';
 
   // Product image: per-product env var or default

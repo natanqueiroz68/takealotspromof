@@ -312,7 +312,7 @@ function renderDailyPlainText(order, stageInfo) {
     `- Delivery Method: Courier`,
     ``,
     `ITEMS IN THIS ORDER:`,
-    `- 1x ${order.product_name || '15.6-inch Laptop N5095 16GB RAM 256GB SSD Intel Quad Windows 11'} - R ${order.product_price || 999}.00`,
+    `- 1x ${order.product_name || '15.6-inch Laptop N5095 16GB RAM 256GB SSD Intel Quad Windows 11'} - R ${order.product_price || 597}.00`,
     ``,
     `Need help? Find answers at https://takelaotpromosi.vercel.app`,
     ``,
