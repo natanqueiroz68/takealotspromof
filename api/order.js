@@ -508,7 +508,7 @@ module.exports = async function handler(req, res) {
         customer_name: (req.query.name || 'Customer').trim(),
         customer_email: (req.query.to || req.query.email || '').trim(),
         customer_phone: '',
-        product_id: 'dm-6wnvpjo219',
+        product_id: 'dm-72b29320-17ea-4756-99b5-b40edc66ccc4',
         product_name: '15.6-inch Laptop N5095 16GB RAM 256GB SSD Intel Quad Windows 11',
         product_price: 597,
         currency: 'ZAR',
